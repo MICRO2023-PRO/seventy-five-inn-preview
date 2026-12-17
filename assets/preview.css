@@ -1,0 +1,3 @@
+.preview-label { margin: 0; padding: .4rem 1rem; text-align: center; background: #f0d39f; color: #132e3a; font-size: .875rem; }
+.kornerstone-layout.preview-dining { display: block; }
+[data-room-results] [hidden] { display: none !important; }

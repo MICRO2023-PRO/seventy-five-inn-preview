@@ -1,0 +1,289 @@
+<!DOCTYPE html><html lang="en"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="assets/preview.css">
+        <title>Rooms &amp; Suites · Seventy Five Inn</title>
+        <link rel="icon" href="assets/seventy-five-mark.svg">
+        <link rel="preload" as="font" href="assets/fonts/inter.woff2" crossorigin="">
+        <link rel="preload" as="font" href="assets/fonts/playfair-display.woff2" crossorigin="">
+        <link rel="preload" as="image" href="assets/images/hotel-lobby.webp">
+        <link rel="stylesheet" href="assets/style.css">
+        <link rel="stylesheet" href="assets/account.css">
+        <link rel="stylesheet" href="assets/booking.css">
+        
+        <link rel="stylesheet" href="assets/dropdowns.css">
+        <link rel="stylesheet" href="assets/dates.css">
+        <link rel="stylesheet" href="assets/interactions.css">
+        <link rel="stylesheet" href="assets/alerts.css">
+        <link rel="stylesheet" media="screen" href="assets/glass.css">
+        <link rel="stylesheet" media="screen" href="assets/navigation.css">
+        
+        
+        
+        <link rel="stylesheet" href="assets/rooms.css">
+        <link rel="stylesheet" href="assets/stay-search.css">
+        <link rel="stylesheet" href="assets/hover.css">
+        <link rel="stylesheet" href="assets/header.css">
+        
+
+        <script defer="" src="assets/navigation.js"></script>
+        <script defer="" src="assets/lucide.min.js"></script>
+        <script defer="" src="assets/dropdowns.js"></script>
+        <script src="assets/preview.js" defer=""></script><script defer="" src="assets/dates.js"></script>
+        <script defer="" src="assets/app.js"></script>
+        
+        
+        
+    </head>
+    <body data-today="2026-12-17">
+        
+            <header class="site-header">
+    <div class="wrap top">
+                    <button class="mobile plain" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainnav" data-menu="mainnav">
+                <svg data-lucide="menu" aria-hidden="true"></svg>            </button>
+                <div class="header-brand"><a class="brand" href="index.html"><img src="assets/seventy-five-mark.svg" alt=""><span>Seventy Five Inn</span></a></div>
+                                <nav id="mainnav" aria-label="Main navigation">
+                                    <a class="" href="index.html">
+                        Home                                            </a>
+                                    <a class="current" aria-current="page" href="rooms.html">
+                        Rooms                        <span class="nav-mark" aria-hidden="true"></span>                    </a>
+                                    <a class="" href="amenities.html">
+                        Amenities                                            </a>
+                                    <a class="" href="dining.html">
+                        Dining                                            </a>
+                                    <a class="" href="about.html">
+                        About Us                                            </a>
+                            </nav>
+            <div class="actions">
+                
+                <a class="btn header-book" href="rooms.html">Browse Rooms <svg data-lucide="arrow-up-right" aria-hidden="true"></svg></a>
+            </div>
+            </div>
+</header>
+    
+
+    
+    
+            <p class="preview-label">Website demo · Sample rooms and rates</p><main><section class="rooms-page" aria-labelledby="rooms-title">
+    <div class="rooms-hero">
+        <div class="wrap">
+            <div class="rooms-crumb">
+                <a href="index.html">Home</a>
+                <svg data-lucide="chevron-right" aria-hidden="true"></svg>                <span aria-current="page">Rooms &amp; Suites</span>
+            </div>
+            <h1 id="rooms-title">Rooms &amp; Suites</h1>
+            <p>Compare nightly rates and availability for your dates.</p>
+        </div>
+    </div>
+    <div class="wrap rooms-content">
+        <form class="search stay-search panel" action="rooms.html" method="get">
+    
+            <label class="picker"><svg data-lucide="calendar-days" aria-hidden="true"></svg><span>Check-in                            <strong>Dec 19, 2026</strong>
+                <input required="" type="date" name="arrival" min="2026-12-17" value="2026-12-19">
+                    </span><svg data-lucide="chevron-down" aria-hidden="true"></svg></label>
+            <label class="picker"><svg data-lucide="calendar-days" aria-hidden="true"></svg><span>Check-out                            <strong>Dec 20, 2026</strong>
+                <input required="" type="date" name="departure" min="2026-12-20" value="2026-12-20">
+                    </span><svg data-lucide="chevron-down" aria-hidden="true"></svg></label>
+            <label class="picker"><svg data-lucide="users" aria-hidden="true"></svg><span>Guests                            <strong>1 Guest</strong>
+                <select name="people"><option value="1" selected="">1 Guest</option><option value="2">2 Guests</option><option value="3">3 Guests</option><option value="4">4 Guests</option><option value="5">5 Guests</option><option value="6">6 Guests</option><option value="7">7 Guests</option><option value="8">8 Guests</option><option value="9">9 Guests</option><option value="10">10 Guests</option></select>
+                    </span><svg data-lucide="chevron-down" aria-hidden="true"></svg></label>
+            <label class="picker"><svg data-lucide="bed-double" aria-hidden="true"></svg><span>Rooms                            <strong>1 Room</strong>
+                <select name="qty"><option value="1" selected="">1 Room</option><option value="2">2 Rooms</option><option value="3">3 Rooms</option><option value="4">4 Rooms</option><option value="5">5 Rooms</option><option value="6">6 Rooms</option><option value="7">7 Rooms</option><option value="8">8 Rooms</option><option value="9">9 Rooms</option><option value="10">10 Rooms</option></select>
+                    </span><svg data-lucide="chevron-down" aria-hidden="true"></svg></label>
+        <a class="stay-reset" aria-label="Reset stay" title="Reset stay" href="rooms.html">
+        <svg data-lucide="rotate-ccw" aria-hidden="true"></svg>    </a>
+    <button class="stay-submit" type="submit"><svg data-lucide="search" aria-hidden="true"></svg> Find rooms</button>
+</form>
+        <div class="listing">
+            <form class="panel rooms-filters" id="filters">
+                                <button type="button" class="plain filter-toggle" data-menu="filter-options" aria-controls="filter-options" aria-expanded="false" hidden="">
+                    <span><svg data-lucide="sliders-horizontal" aria-hidden="true"></svg> Filters</span>
+                    <svg data-lucide="chevron-down" aria-hidden="true"></svg>                </button>
+                <div id="filter-options">
+                    <div class="rooms-filter-fields stack">
+                        <h2><svg data-lucide="sliders-horizontal" aria-hidden="true"></svg> Filters</h2>
+                        <div class="rooms-filter-group" role="group" aria-labelledby="room-price-label">
+                            <b id="room-price-label">Nightly price (₱)</b>
+                            <div class="pair">
+                                                                    <input name="min" type="number" min="0" aria-label="Minimum price" placeholder="Min" value="">
+                                                                    <input name="max" type="number" min="0" aria-label="Maximum price" placeholder="Max" value="">
+                                                            </div>
+                        </div>
+                                                    <fieldset>
+                                <legend>Room type</legend>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="type[]" value="1">
+                                        Deluxe Room                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="type[]" value="2">
+                                        Executive Suite                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="type[]" value="3">
+                                        Premier Suite                                    </label>
+                                                            </fieldset>
+                                                    <fieldset>
+                                <legend>Amenities</legend>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="3">
+                                        Air conditioning                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="7">
+                                        Bathtub                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="8">
+                                        Breakfast included                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="4">
+                                        City view                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="10">
+                                        Daily housekeeping                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="1">
+                                        High-speed Wi-Fi                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="5">
+                                        In-room safe                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="9">
+                                        Separate lounge                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="2">
+                                        Smart TV                                    </label>
+                                                                    <label class="check">
+                                        <input type="checkbox" name="features[]" value="6">
+                                        Work desk                                    </label>
+                                                            </fieldset>
+                                                <label>
+                            Minimum capacity
+                            <select name="capacity"><option value="1" selected="">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select>
+                        </label>
+                        
+                        <a class="btn light" data-filter-link="" href="rooms.html">
+                            Reset filters
+                        </a>
+                        
+                    </div>
+                </div>
+            </form>
+            <div class="rooms-results">
+                <div class="rooms-toolbar">
+                    <div class="inline">
+                        <b data-found="" aria-live="polite">3 room types found</b>
+                        
+                        
+                    </div>
+                    <label class="inline rooms-sort">
+                        <span>Sort by</span>
+                        <select form="filters" name="sort" aria-label="Sort by">
+                            <option value="low" selected="">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Room category</option>                        </select>
+                    </label>
+                </div>
+                
+                
+                <div data-room-results="" data-filter-results="" data-room-count="3">
+            <article class="listing-row" data-details="{&quot;id&quot;:&quot;1&quot;,&quot;name&quot;:&quot;Deluxe Room&quot;,&quot;rate&quot;:5900,&quot;capacity&quot;:2,&quot;amenities&quot;:[&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;10&quot;]}">
+            <div class="listing-photo">
+                <a href="room-1.html" aria-label="View Deluxe Room">
+                    <img src="assets/images/deluxe.jpg" alt="" decoding="async" loading="eager">
+                </a>
+                
+            </div>
+            <div class="rooms-card-body">
+                <div class="rooms-card-heading">
+                    <h2>Deluxe Room</h2>
+                                    </div>
+                <div class="specs"><span><svg data-lucide="users" aria-hidden="true"></svg>Up to 2 guests</span><span><svg data-lucide="bed-double" aria-hidden="true"></svg>1 King Bed</span></div>                                    <p>A quiet retreat with a king bed and warm oak finishes.</p>
+                                                    <small>High-speed Wi-Fi · Smart TV · Air conditioning · City view</small>
+                                <div class="rooms-card-footer">
+                    <span class="rooms-rate">
+                        <b class="price">₱5,900</b>
+                        / night
+                    </span>
+                    <div class="rooms-card-actions">
+                        <a class="btn light" href="room-1.html">
+                            View details <svg data-lucide="arrow-right" aria-hidden="true"></svg>                        </a>
+                                                    
+                                            </div>
+                </div>
+            </div>
+        </article>
+            <article class="listing-row" data-details="{&quot;id&quot;:&quot;2&quot;,&quot;name&quot;:&quot;Executive Suite&quot;,&quot;rate&quot;:8900,&quot;capacity&quot;:3,&quot;amenities&quot;:[&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;6&quot;,&quot;7&quot;,&quot;8&quot;,&quot;10&quot;]}">
+            <div class="listing-photo">
+                <a href="room-2.html" aria-label="View Executive Suite">
+                    <img src="assets/images/executive.jpg" alt="" decoding="async" loading="lazy">
+                </a>
+                
+            </div>
+            <div class="rooms-card-body">
+                <div class="rooms-card-heading">
+                    <h2>Executive Suite</h2>
+                                    </div>
+                <div class="specs"><span><svg data-lucide="users" aria-hidden="true"></svg>Up to 3 guests</span><span><svg data-lucide="bed-double" aria-hidden="true"></svg>1 King Bed</span></div>                                    <p>A spacious suite with a dedicated work area, marble bath and a window-side seat overlooking the city.</p>
+                                                    <small>High-speed Wi-Fi · Smart TV · Air conditioning · City view</small>
+                                <div class="rooms-card-footer">
+                    <span class="rooms-rate">
+                        <b class="price">₱8,900</b>
+                        / night
+                    </span>
+                    <div class="rooms-card-actions">
+                        <a class="btn light" href="room-2.html">
+                            View details <svg data-lucide="arrow-right" aria-hidden="true"></svg>                        </a>
+                                                    
+                                            </div>
+                </div>
+            </div>
+        </article>
+            <article class="listing-row" data-details="{&quot;id&quot;:&quot;3&quot;,&quot;name&quot;:&quot;Premier Suite&quot;,&quot;rate&quot;:12900,&quot;capacity&quot;:4,&quot;amenities&quot;:[&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;6&quot;,&quot;7&quot;,&quot;8&quot;,&quot;9&quot;,&quot;10&quot;]}">
+            <div class="listing-photo">
+                <a href="room-3.html" aria-label="View Premier Suite">
+                    <img src="assets/images/premier.jpg" alt="" decoding="async" loading="lazy">
+                </a>
+                
+            </div>
+            <div class="rooms-card-body">
+                <div class="rooms-card-heading">
+                    <h2>Premier Suite</h2>
+                                    </div>
+                <div class="specs"><span><svg data-lucide="users" aria-hidden="true"></svg>Up to 4 guests</span><span><svg data-lucide="bed-double" aria-hidden="true"></svg>1 King Bed</span></div>                                    <p>An expansive corner suite with a separate lounge, handcrafted furnishings and panoramic sunset views.</p>
+                                                    <small>High-speed Wi-Fi · Smart TV · Air conditioning · City view</small>
+                                <div class="rooms-card-footer">
+                    <span class="rooms-rate">
+                        <b class="price">₱12,900</b>
+                        / night
+                    </span>
+                    <div class="rooms-card-actions">
+                        <a class="btn light" href="room-3.html">
+                            View details <svg data-lucide="arrow-right" aria-hidden="true"></svg>                        </a>
+                                                    
+                                            </div>
+                </div>
+            </div>
+        </article>
+    <p class="empty" data-preview-empty="" hidden="">No sample rooms match. Try clearing the filters.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+                <footer class="hotel-footer">
+    <div class="wrap">
+        <div>
+            <a class="brand" href="index.html"><img src="assets/seventy-five-mark.svg" alt=""><span>Seventy Five Inn</span></a>            <address>9404 Urma Drive, Airport Village, Parañaque, Metro Manila 1705, Philippines</address>
+        </div>
+        <div>
+            <h2>Front desk</h2>
+            <a href="tel:+639664424189">
+                <svg data-lucide="phone" aria-hidden="true"></svg> +63 966 442 4189            </a>
+            <a href="mailto:seventyfive.inn@gmail.com"><svg data-lucide="mail" aria-hidden="true"></svg> seventyfive.inn@gmail.com</a>
+        </div>
+        <div>
+            <h2>Your stay</h2>
+            <a href="rooms.html">Rooms &amp; Suites <svg data-lucide="arrow-up-right" aria-hidden="true"></svg></a>
+            <a href="about.html#about-contact-title">Contact &amp; location <svg data-lucide="arrow-up-right" aria-hidden="true"></svg></a>
+        </div>
+            </div>
+</footer>
+    
+    
+
+</body></html>
